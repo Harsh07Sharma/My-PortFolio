@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global polish */
+html { scroll-behavior: smooth; }
+* { @apply antialiased; }
+::selection { @apply bg-indigo-500/30; }
+.section { @apply max-w-6xl mx-auto px-6; }
+
+/* Fancy utilities */
+.glass { @apply bg-white/70 dark:bg-gray-800/70 backdrop-blur-lg; }
+.btn-primary { @apply inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-indigo-600 text-white font-medium shadow-lg hover:bg-indigo-700 transition; }
+.btn-ghost  { @apply inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-indigo-500 text-indigo-600 dark:text-indigo-400 hover:bg-indigo-50 dark:hover:bg-indigo-900/40 transition; }
+
+.gradient-text {
+  background: linear-gradient(90deg,#6366f1,#a855f7,#ec4899);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: gradient 10s ease infinite; background-size: 200% 200%;
+}
